@@ -10,7 +10,7 @@ using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 
-namespace BL
+namespace EB
 {
     public class PlayerCamera : MonoBehaviour
     {
@@ -467,4 +467,5 @@ namespace BL
 #endregion
     
     }
+
 }
